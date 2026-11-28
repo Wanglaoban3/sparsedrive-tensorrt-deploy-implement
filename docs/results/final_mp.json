@@ -1,0 +1,17 @@
+{
+  "planning": {
+    "obj_col": 0.0,
+    "obj_box_col": 0.001610305988126331,
+    "L2": 0.745944573647446
+  },
+  "motion": {
+    "car_EPA": 0.60412147505423,
+    "pedestrian_EPA": 0.49812558575445176,
+    "car_min_ade_err": 0.3415937976992565,
+    "car_min_fde_err": 0.46766034449803406,
+    "car_miss_rate_err": 0.05156720465144966,
+    "pedestrian_min_ade_err": 0.7286438784855034,
+    "pedestrian_min_fde_err": 1.041686842301198,
+    "pedestrian_miss_rate_err": 0.13780549156169053
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "platform": "NVIDIA Orin X",
+  "fps": 5,
+  "frames": 20350,
+  "skip_lag": 0,
+  "skip_wd": 0,
+  "p50_ms": {
+    "pre": 0.976,
+    "bb2": 14.591,
+    "hd": 17.927,
+    "mp": 4.712,
+    "post": 0.158,
+    "infer": 37.229,
+    "gpu": 38.370,
+    "svc": 38.417
+  },
+  "baseline_p50_ms": {
+    "gpu": 43.760,
+    "svc": 43.737
+  },
+  "engines": {
+    "bb2": "e_bb2_fpntrans_nocast.engine",
+    "hd": "e_hd_kpsplug_sampling.engine",
+    "mp": "e_mp_q180q.engine"
+  },
+  "plugin": "/usr/local/lib/libsparse_final_fpn_mapopt.so",
+  "md5": {
+    "bb2": "7b44146fb8b7be29540e3727c25fa5e8",
+    "hd": "ea1c3f46afdc3b6d342764a0ae2c8e58",
+    "mp": "2ad3b6ba4a1577e2b85dc5c2ca0c1f52",
+    "plugin": "ac67a8a6137ae6354f3d3b20172d42fa"
+  }
+}

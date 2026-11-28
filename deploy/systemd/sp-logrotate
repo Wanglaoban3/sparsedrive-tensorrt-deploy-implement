@@ -1,0 +1,9 @@
+/var/log/sp/*.log {
+    daily
+    size 100M
+    rotate 5
+    compress
+    copytruncate
+    missingok
+    notifempty
+}
